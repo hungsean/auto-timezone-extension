@@ -1,0 +1,76 @@
+#atz-tooltip {
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  background: #1c1c2e !important;
+  color: #e8e8f0 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  border-radius: 10px !important;
+  padding: 10px 14px !important;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4), 0 1px 4px rgba(0, 0, 0, 0.2) !important;
+  max-width: 300px !important;
+  min-width: 180px !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  pointer-events: none;
+  user-select: none;
+}
+
+#atz-tooltip .atz-main {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+#atz-tooltip .atz-icon {
+  font-size: 15px !important;
+  flex-shrink: 0 !important;
+}
+
+#atz-tooltip .atz-time {
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  color: #fff !important;
+  letter-spacing: 0.01em !important;
+}
+
+#atz-tooltip .atz-label {
+  font-size: 11px !important;
+  color: #888 !important;
+  margin-left: 2px !important;
+}
+
+#atz-tooltip .atz-meta {
+  margin-top: 5px !important;
+  padding-top: 5px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  font-size: 11px !important;
+  color: #8888aa !important;
+}
+
+#atz-tooltip .atz-warn {
+  color: #f59e0b !important;
+  font-size: 12px !important;
+}
+
+#atz-tooltip .atz-conf {
+  flex: 1 !important;
+}
+
+#atz-tooltip .atz-click-hint {
+  font-size: 10px !important;
+  color: #666688 !important;
+  cursor: pointer !important;
+}
+
+#atz-tooltip .atz-reason {
+  margin-top: 6px !important;
+  padding-top: 6px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  font-size: 12px !important;
+  color: #aaaacc !important;
+  line-height: 1.4 !important;
+}
