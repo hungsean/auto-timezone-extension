@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Timezone",
+  "version": "1.0.0",
+  "description": "Hover over time strings to instantly see the converted time in your timezone. 3-level detection: explicit annotations → rules → AI fallback.",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/content.js"],
+      "css": ["dist/tooltip.css"]
+    }
+  ],
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Auto Timezone 設定"
+  }
+}

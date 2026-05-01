@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Timezone 設定</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <span class="logo">🕐</span>
+    <h1>Auto Timezone</h1>
+  </header>
+
+  <form id="form">
+    <section class="section">
+      <h2>目標時區</h2>
+      <div class="field-row">
+        <input
+          type="text"
+          id="targetTimezone"
+          placeholder="例：Asia/Taipei"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="button" id="detectTz" title="自動偵測系統時區">偵測</button>
+      </div>
+      <p class="hint">使用 IANA 時區名稱，例如 Asia/Taipei、America/New_York</p>
+    </section>
+
+    <section class="section" id="aiSection">
+      <h2>AI 推斷設定</h2>
+      <div class="field-row toggle-row">
+        <label for="enableAI">啟用 AI 推斷（Level 3）</label>
+        <input type="checkbox" id="enableAI" />
+      </div>
+
+      <label for="apiKey">Anthropic API 金鑰</label>
+      <input
+        type="password"
+        id="apiKey"
+        placeholder="sk-ant-..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+
+      <label for="aiThreshold">最低信心度閾值：<strong id="thresholdValue">0.5</strong></label>
+      <input
+        type="range"
+        id="aiThreshold"
+        min="0.1"
+        max="0.9"
+        step="0.05"
+      />
+      <div class="range-labels">
+        <span>寬鬆 0.1</span>
+        <span>嚴格 0.9</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>快捷鍵</h2>
+      <input
+        type="text"
+        id="shortcut"
+        placeholder="例：Alt+T"
+        autocomplete="off"
+      />
+      <p class="hint">格式：修飾鍵+字母，例如 Alt+T、Ctrl+Z</p>
+    </section>
+
+    <div id="status" class="status" style="display:none"></div>
+
+    <button type="submit" class="save-btn">儲存設定</button>
+  </form>
+
+  <script src="dist/popup.js"></script>
+</body>
+</html>
